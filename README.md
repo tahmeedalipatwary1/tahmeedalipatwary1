@@ -81,10 +81,17 @@ I am a **Computer Science and Engineering** graduate from **American Internation
 
 ### 🤝 Leadership & Volunteering
 
-- **AIUB Community of Engineering Students (ACES)** *(09/2022 – 09/2025)*
-  - Led a **32-member** volunteer team and co-organized **ICREST 2023 & 2025** international conferences.
-  - Initiated and led a flood-relief crowdfunding campaign (**BDT 1,20,000**) coordinating medicine, food, and sanitary supply distribution across Bangladesh.
-  - Organized technical workshops for **800+ engineering students** and arranged **Bangladesh Physics Olympiad 2024** at AIUB.
+- **Event Co-ordinator — AIUB Community of Engineering Students (ACES)** *(May 2024 – Sept 2025)*
+  - Planned and executed engineering community events, Faculty of Engineering Capstone projects, seminars, and webinars, managing logistics for **300–500 participants** per event.
+  - Led and coordinated a **32-member** volunteer team, ensuring seamless operations and high-quality event delivery.
+  - Co-organized **ICREST 2023 & 2025**, two prestigious international conferences, in collaboration with **IEEE AIUB Student Branch** and **ESAB AIUB**.
+  - Initiated and led a community relief campaign, crowdfunding **BDT 1,20,000** and coordinating the distribution of medicine, food, and sanitary supplies to flood-affected communities across Bangladesh.
+- **Executive — AIUB Community of Engineering Students (ACES)** *(July 2023 – May 2024)*
+  - Drove student engagement initiatives by organizing skill-building workshops for **1000+ engineering students**, fostering academic and professional development.
+  - Arranged **Bangladesh Physics Olympiad 2024** hosted by AIUB.
+- **Volunteer — AIUB Community of Engineering Students (ACES)** *(Sept 2022 – July 2023)*
+  - Supported event setup and registration for **10+ community events**, ensuring accurate data entry for **350+ attendees**.
+  - Collaborated with a team to distribute resources, streamlining event operations.
 
 ---
 
