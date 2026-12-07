@@ -3,7 +3,7 @@
 </div>
 
 <p align="center">
-  <b>🚀 B.Sc. in CSE (AIUB) | Deep Learning, Computer Vision & NLP Researcher | SQA Engineer</b>
+  <b>🚀 B.Sc. in CSE (AIUB) | Applied AI, Computer Vision & NLP Researcher | SQA Engineer</b>
 </p>
 
 <p align="center">
