@@ -71,11 +71,7 @@ I am a **Computer Science and Engineering** graduate from **American Internation
 | Project | Focus / Stack | Description |
 | :--- | :--- | :--- |
 | **[ULENet — B.Sc. Thesis](https://github.com/tahmeedalipatwary1/official_Bsc_thesis_summer2025)** | Jupyter Notebook, Deep Learning, CV | Dual-path EfficientNet-B4 + multi-scale CNN for underwater garbage detection (85.19% accuracy, Grad-CAM & t-SNE) |
-| **[B.Sc. CourseWorks (AIUB)](https://github.com/tahmeedalipatwary1/Bsc_CourseWorks_AIUB)** | Jupyter Notebook, Python | Selected B.Sc. coursework, projects, and reports from AIUB |
-| **[Data Science Coursework](https://github.com/tahmeedalipatwary1/data_science_course_work)** | R, Data Analysis & Visualization | Statistical analysis, exploratory data analysis, and visualization coursework |
-| **[AMIR Lab Task](https://github.com/tahmeedalipatwary1/AMIRlab_task)** | Jupyter Notebook, Python, ML | Machine learning and research lab problem-solving notebooks |
-| **[FoodOnline](https://github.com/tahmeedalipatwary1/foodOnline)** | Python, Web Engineering | Python-based online food ordering web application |
-| **[Web Technologies](https://github.com/tahmeedalipatwary1/Web-Technologies-Section-E)** | PHP, REST APIs, Web | Full-stack web engineering coursework and backend implementations |
+| **[Brain Tumor MRI Image Processing & CNN](https://github.com/tahmeedalipatwary1/Brain_Tumor_MRI_Image_Processing_CNN)** | PyTorch, DenseNet121, OpenCV, Grad-CAM | End-to-end 4-class brain tumor MRI classification with ROI cropping, bilateral filtering, CLAHE, and Grad-CAM explainability |
 
 ---
 
